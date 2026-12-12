@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juan Martín Bouchard — Sistemas Autónomos &amp; Agentes de IA</title>
+  <meta name="description" content="Portfolio técnico de sistemas autónomos y agentes de IA en producción a 0 €/mes: arquitectura serverless, resiliencia de modelos y trazabilidad de versiones.">
+  <meta name="theme-color" content="#090c10">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#proyectos">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Inicio — Juan Martín Bouchard">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Juan Martín Bouchard</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#arquitectura">Arquitectura</a>
+        <a href="#versiones">Versiones</a>
+        <a href="https://github.com/juanmartinbouchard-cloud" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+
+      <div class="status-pill" title="El código fuente permanece en repositorios privados; aquí se documenta arquitectura y evolución">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>Código privado · Docs públicas</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-eyebrow">
+          <span class="mono-tag">PORTFOLIO DE INGENIERÍA DE AGENTES</span>
+          <span class="sep" aria-hidden="true">/</span>
+          <span class="mono-tag mono-tag--emerald">PRODUCCIÓN 24/7</span>
+        </div>
+
+        <h1 class="hero-title">
+          Sistemas Autónomos &amp; Agentes de IA en Producción
+        </h1>
+
+        <p class="hero-subtitle">
+          Arquitecturas <em>serverless</em> y pipelines autónomos diseñados para operar de forma continua a <strong>0 €/mes</strong>, con enrutamiento resiliente de modelos IA, cumplimiento normativo y versionado semántico reproducible.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="#proyectos">Explorar sistemas</a>
+          <a class="btn btn--ghost" href="#versiones">Historial de 9 versiones</a>
+        </div>
+
+        <dl class="kpi-grid" aria-label="Métricas agregadas de producción">
+          <div class="kpi-card">
+            <dt>Agentes en producción</dt>
+            <dd class="kpi-value">2 <span class="kpi-unit">24/7</span></dd>
+            <span class="kpi-note">Ejecución autónoma en nube</span>
+          </div>
+          <div class="kpi-card">
+            <dt>Coste de infraestructura</dt>
+            <dd class="kpi-value kpi-value--emerald">0 <span class="kpi-unit">€/mes</span></dd>
+            <span class="kpi-note">Cloudflare Free + GitHub Actions</span>
+          </div>
+          <div class="kpi-card">
+            <dt>Releases versionadas</dt>
+            <dd class="kpi-value kpi-value--amber">9 <span class="kpi-unit">tags</span></dd>
+            <span class="kpi-note">v1.0.0 → v1.4.0 &amp; v3.0.0</span>
+          </div>
+          <div class="kpi-card">
+            <dt>Cobertura de verificación</dt>
+            <dd class="kpi-value">74 <span class="kpi-unit">tests</span></dd>
+            <span class="kpi-note">16 suites + TypeScript estricto</span>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">01 / SISTEMAS DESPLEGADOS</span>
+            <h2>Proyectos destacados</h2>
+          </div>
+          <p class="section-desc">
+            Cada ficha detalla el problema operativo, las decisiones técnicas para mantener coste cero y las garantías de seguridad sin exponer código propietario.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Proyecto 1 -->
+          <article class="project-card">
+            <div class="project-top">
+              <div class="project-badges">
+                <span class="badge badge--emerald">Cloudflare Workers · 8x/día</span>
+                <span class="badge badge--amber mono">v1.4.0</span>
+              </div>
+              <h3>AgenteCaptacionWeb 24/7</h3>
+              <p class="project-summary">
+                Agente autónomo de inteligencia comercial que descubre negocios locales independientes sin web propia en España, valida su ausencia digital por DNS/HTTP y asiste al operador mediante CRM privado y Telegram.
+              </p>
+            </div>
+
+            <div class="capability-grid">
+              <div class="cap-item">
+                <span class="cap-label">Descubrimiento</span>
+                <span class="cap-value">Overpass XML-safe + Nominatim + DoH 1.1.1.1</span>
+              </div>
+              <div class="cap-item">
+                <span class="cap-label">Router IA</span>
+                <span class="cap-value">Gemini Free + Workers AI fallback (cuotas DST)</span>
+              </div>
+              <div class="cap-item">
+                <span class="cap-label">Seguridad</span>
+                <span class="cap-value">HMAC-SHA256, CSP nonce, SSRF-safe, Zod</span>
+              </div>
+              <div class="cap-item">
+                <span class="cap-label">Normativa</span>
+                <span class="cap-value">RGPD / LSSI-CE, supresión y limpieza PII</span>
+              </div>
+            </div>
+
+            <div class="tradeoff-box">
+              <h4>Reto de ingeniería resuelto</h4>
+              <p>
+                Operar bajo el límite gratuito de Workers (10 ms CPU y &lt;40 subrequests por ciclo) evitando agotar cuotas de Gemini: cron usa lógica determinista y cola diferida en D1, reservando la IA generativa y sus cachés para solicitudes bajo demanda.
+              </p>
+            </div>
+
+            <div class="stack-row" aria-label="Tecnologías de AgenteCaptacionWeb">
+              <span class="chip">Cloudflare Workers</span>
+              <span class="chip">Cloudflare D1</span>
+              <span class="chip">Workers AI</span>
+              <span class="chip">Gemini API</span>
+              <span class="chip">TypeScript</span>
+              <span class="chip">Vitest (74 tests)</span>
+              <span class="chip">Telegram Bot</span>
+            </div>
+
+            <div class="project-actions">
+              <a class="btn btn--secondary" href="https://github.com/juanmartinbouchard-cloud/juanmartinbouchard-cloud.github.io/blob/main/projects/agente-captacion-web.md" target="_blank" rel="noopener noreferrer">
+                Leer ficha técnica en GitHub
+              </a>
+              <button class="btn btn--text" type="button" data-jump-arch="acw">Ver arquitectura →</button>
+            </div>
+          </article>
+
+          <!-- Proyecto 2 -->
+          <article class="project-card">
+            <div class="project-top">
+              <div class="project-badges">
+                <span class="badge badge--emerald">GitHub Actions · Cada 4h</span>
+                <span class="badge badge--amber mono">v3.0.0</span>
+              </div>
+              <h3>Auto Shorts Bot</h3>
+              <p class="project-summary">
+                Pipeline <em>zero-touch</em> en la nube que localiza clips virales de <em>streamers</em>, genera guion y momentos de impacto con Gemini 3 Flash, renderiza vídeo vertical 1080×1920 y publica en YouTube sin intervención manual.
+              </p>
+            </div>
+
+            <div class="capability-grid">
+              <div class="cap-item">
+                <span class="cap-label">Extracción</span>
+                <span class="cap-value">yt-dlp + Deno runtime + deduplicación Git</span>
+              </div>
+              <div class="cap-item">
+                <span class="cap-label">Dirección IA</span>
+                <span class="cap-value">Gemini 3 Flash (thinking_level=LOW) JSON</span>
+              </div>
+              <div class="cap-item">
+                <span class="cap-label">Renderizado</span>
+                <span class="cap-value">Pillow + FFmpeg 1080×1920 + spotlight SFX</span>
+              </div>
+              <div class="cap-item">
+                <span class="cap-label">Publicación</span>
+                <span class="cap-value">YouTube Data API v3 resumible (OAuth token)</span>
+              </div>
+            </div>
+
+            <div class="tradeoff-box">
+              <h4>Reto de ingeniería resuelto</h4>
+              <p>
+                Ejecutar edición multimedia pesada en runners efímeros sin persistencia ni navegador gráfico: migración desde automatización Playwright hacia subida directa por YouTube API v3, mezcla de audio multi-pista y registro automático en <code>history.json</code>.
+              </p>
+            </div>
+
+            <div class="stack-row" aria-label="Tecnologías de Auto Shorts Bot">
+              <span class="chip">GitHub Actions</span>
+              <span class="chip">Python 3.12</span>
+              <span class="chip">Gemini 3 Flash</span>
+              <span class="chip">FFmpeg</span>
+              <span class="chip">Pillow</span>
+              <span class="chip">yt-dlp + Deno</span>
+              <span class="chip">YouTube API v3</span>
+            </div>
+
+            <div class="project-actions">
+              <a class="btn btn--secondary" href="https://github.com/juanmartinbouchard-cloud/juanmartinbouchard-cloud.github.io/blob/main/projects/auto-shorts-bot.md" target="_blank" rel="noopener noreferrer">
+                Leer ficha técnica en GitHub
+              </a>
+              <button class="btn btn--text" type="button" data-jump-arch="asb">Ver arquitectura →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="arquitectura" class="section section--tinted">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">02 / DISEÑO DE SISTEMAS</span>
+            <h2>Diagramas de arquitectura interactivos</h2>
+          </div>
+          <div class="tab-group" role="tablist" aria-label="Selector de diagrama de arquitectura">
+            <button
+              class="tab-btn is-active"
+              type="button"
+              role="tab"
+              id="tab-acw"
+              aria-selected="true"
+              aria-controls="panel-acw"
+              data-arch-tab="acw">
+              AgenteCaptacionWeb (v1.4.0)
+            </button>
+            <button
+              class="tab-btn"
+              type="button"
+              role="tab"
+              id="tab-asb"
+              aria-selected="false"
+              aria-controls="panel-asb"
+              data-arch-tab="asb">
+              Auto Shorts Bot (v3.0.0)
+            </button>
+          </div>
+        </div>
+
+        <div class="arch-stage">
+          <!-- Diagrama 1: AgenteCaptacionWeb -->
+          <div class="arch-panel is-active" id="panel-acw" role="tabpanel" aria-labelledby="tab-acw">
+            <div class="svg-frame">
+              <svg viewBox="0 0 960 390" role="img" aria-label="Diagrama de arquitectura de AgenteCaptacionWeb 24/7">
+                <defs>
+                  <marker id="arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"></path>
+                  </marker>
+                  <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"></path>
+                  </marker>
+                  <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"></path>
+                  </marker>
+                </defs>
+
+                <!-- Connectors -->
+                <path d="M 205 95 L 255 95" stroke="#10b981" stroke-width="2" fill="none" marker-end="url(#arrow-emerald)"/>
+                <path d="M 465 95 L 515 95" stroke="#10b981" stroke-width="2" fill="none" marker-end="url(#arrow-emerald)"/>
+                <path d="M 725 95 L 775 95" stroke="#f59e0b" stroke-width="2" fill="none" marker-end="url(#arrow-amber)"/>
+
+                <path d="M 360 145 L 360 225" stroke="#64748b" stroke-width="2" stroke-dasharray="4 4" fill="none" marker-end="url(#arrow-slate)"/>
+                <path d="M 620 145 L 620 225" stroke="#f59e0b" stroke-width="2" fill="none" marker-end="url(#arrow-amber)"/>
+                <path d="M 480 280 L 515 280" stroke="#10b981" stroke-width="2" fill="none" marker-end="url(#arrow-emerald)"/>
+                <path d="M 725 280 L 775 280" stroke="#10b981" stroke-width="2" fill="none" marker-end="url(#arrow-emerald)"/>
+
+                <!-- Node 1 -->
+                <rect x="25" y="45" width="180" height="100" rx="10" fill="#11161f" stroke="#10b981" stroke-width="1.5"/>
+                <text x="41" y="72" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="11">TRIGGER · 8x/DÍA</text>
+                <text x="41" y="96" fill="#f1f5f9" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">Cloudflare Cron</text>
+                <text x="41" y="118" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">07:00–21:00 UTC</text>
+                <text x="41" y="134" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Máx. 6 leads / ciclo</text>
+
+                <!-- Node 2 -->
+                <rect x="255" y="45" width="210" height="100" rx="10" fill="#11161f" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+                <text x="271" y="72" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="11">DESCUBRIMIENTO</text>
+                <text x="271" y="96" fill="#f1f5f9" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">Overpass + Rescate</text>
+                <text x="271" y="118" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">XML-safe · Nominatim · Serper</text>
+                <text x="271" y="134" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">DoH 1.1.1.1 + HTTP 512 KB</text>
+
+                <!-- Node 3 -->
+                <rect x="515" y="45" width="210" height="100" rx="10" fill="#11161f" stroke="#f59e0b" stroke-width="1.5"/>
+                <text x="531" y="72" fill="#f59e0b" font-family="JetBrains Mono, monospace" font-size="11">ROUTER IA + CUOTAS</text>
+                <text x="531" y="96" fill="#f1f5f9" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">Gemini + Workers AI</text>
+                <text x="531" y="118" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Timeout 10s · Cuotas DST</text>
+                <text x="531" y="134" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Cola diferida 429/503 · Zod</text>
+
+                <!-- Node 4 -->
+                <rect x="775" y="45" width="160" height="100" rx="10" fill="#11161f" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+                <text x="791" y="72" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="11">ALERTAS</text>
+                <text x="791" y="96" fill="#f1f5f9" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">Telegram Bot</text>
+                <text x="791" y="118" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Candidatos ≥ 70/100</text>
+                <text x="791" y="134" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Alertas de sistema</text>
+
+                <!-- Node 5 (Bottom Left-Center) -->
+                <rect x="255" y="230" width="225" height="110" rx="10" fill="#11161f" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+                <text x="271" y="257" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="11">CLOUDFLARE D1 (SQLITE)</text>
+                <text x="271" y="281" fill="#f1f5f9" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">Memoria &amp; Cachés</text>
+                <text x="271" y="303" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Caché 45d/30d · Purga 90d</text>
+                <text x="271" y="321" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Supresión RGPD + Lock IA</text>
+
+                <!-- Node 6 (Bottom Center-Right) -->
+                <rect x="515" y="230" width="210" height="110" rx="10" fill="#11161f" stroke="#10b981" stroke-width="1.5"/>
+                <text x="531" y="257" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="11">PANEL PRIVADO</text>
+                <text x="531" y="281" fill="#f1f5f9" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">CRM &amp; Asistente</text>
+                <text x="531" y="303" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Cookie HMAC · CSP nonce</text>
+                <text x="531" y="321" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Outreach 1-clic + QR SVG</text>
+
+                <!-- Node 7 (Bottom Right) -->
+                <rect x="775" y="230" width="160" height="110" rx="10" fill="#11161f" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+                <text x="791" y="257" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="11">CI / RELEASE</text>
+                <text x="791" y="281" fill="#f1f5f9" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">GitHub Actions</text>
+                <text x="791" y="303" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">74 tests + tsc strict</text>
+                <text x="791" y="321" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Deploy por tag/release</text>
+              </svg>
+            </div>
+            <p class="arch-caption">
+              Flujo serverless completo de <strong>AgenteCaptacionWeb</strong>: el cron evita gastar IA en segundo plano usando cola diferida y caché en D1, reservando la rotación Gemini/Workers AI para solicitudes manuales y candidatos cualificados.
+            </p>
+          </div>
+
+          <!-- Diagrama 2: Auto Shorts Bot -->
+          <div class="arch-panel" id="panel-asb" role="tabpanel" aria-labelledby="tab-asb" hidden>
+            <div class="svg-frame">
+              <svg viewBox="0 0 960 390" role="img" aria-label="Diagrama de arquitectura de Auto Shorts Bot">
+                <defs>
+                  <marker id="asb-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"></path>
+                  </marker>
+                  <marker id="asb-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"></path>
+                  </marker>
+                </defs>
+
+                <!-- Connectors -->
+                <path d="M 205 95 L 255 95" stroke="#10b981" stroke-width="2" fill="none" marker-end="url(#asb-emerald)"/>
+                <path d="M 465 95 L 515 95" stroke="#f59e0b" stroke-width="2" fill="none" marker-end="url(#asb-amber)"/>
+                <path d="M 725 95 L 775 95" stroke="#10b981" stroke-width="2" fill="none" marker-end="url(#asb-emerald)"/>
+                <path d="M 855 145 L 855 225" stroke="#10b981" stroke-width="2" fill="none" marker-end="url(#asb-emerald)"/>
+                <path d="M 775 280 L 660 280" stroke="#f59e0b" stroke-width="2" fill="none" marker-end="url(#asb-amber)"/>
+                <path d="M 435 280 L 350 280" stroke="#10b981" stroke-width="2" fill="none" marker-end="url(#asb-emerald)"/>
+
+                <!-- Node 1 -->
+                <rect x="25" y="45" width="180" height="100" rx="10" fill="#11161f" stroke="#10b981" stroke-width="1.5"/>
+                <text x="41" y="72" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="11">CLOUD RUNNER · 4H</text>
+                <text x="41" y="96" fill="#f1f5f9" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">GitHub Actions</text>
+                <text x="41" y="118" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">ubuntu-latest + Python 3.12</text>
+                <text x="41" y="134" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Cron + workflow_dispatch</text>
+
+                <!-- Node 2 -->
+                <rect x="255" y="45" width="210" height="100" rx="10" fill="#11161f" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+                <text x="271" y="72" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="11">SCRAPER + EXTRACCIÓN</text>
+                <text x="271" y="96" fill="#f1f5f9" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">yt-dlp + Deno</text>
+                <text x="271" y="118" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Clips US Streamers (15–55s)</text>
+                <text x="271" y="134" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Filtro viral + anti-duplicados</text>
+
+                <!-- Node 3 -->
+                <rect x="515" y="45" width="210" height="100" rx="10" fill="#11161f" stroke="#f59e0b" stroke-width="1.5"/>
+                <text x="531" y="72" fill="#f59e0b" font-family="JetBrains Mono, monospace" font-size="11">DIRECCIÓN CREATIVA</text>
+                <text x="531" y="96" fill="#f1f5f9" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">Gemini 3 Flash</text>
+                <text x="531" y="118" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">thinking_level=LOW</text>
+                <text x="531" y="134" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Hook, freeze_sec, captions</text>
+
+                <!-- Node 4 -->
+                <rect x="775" y="45" width="160" height="100" rx="10" fill="#11161f" stroke="#10b981" stroke-width="1.5"/>
+                <text x="791" y="72" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="11">RENDER VERTICAL</text>
+                <text x="791" y="96" fill="#f1f5f9" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">Pillow + FFmpeg</text>
+                <text x="791" y="118" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">1080×1920 + blur fondo</text>
+                <text x="791" y="134" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Audio slowed + SFX boom</text>
+
+                <!-- Node 5 (Bottom Right) -->
+                <rect x="775" y="230" width="160" height="110" rx="10" fill="#11161f" stroke="#10b981" stroke-width="1.5"/>
+                <text x="791" y="257" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="11">PUBLICACIÓN</text>
+                <text x="791" y="281" fill="#f1f5f9" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">YouTube API v3</text>
+                <text x="791" y="303" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Subida resumible OAuth</text>
+                <text x="791" y="321" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Modo skip-upload dry-run</text>
+
+                <!-- Node 6 (Bottom Center) -->
+                <rect x="435" y="230" width="225" height="110" rx="10" fill="#11161f" stroke="#f59e0b" stroke-width="1.5"/>
+                <text x="451" y="257" fill="#f59e0b" font-family="JetBrains Mono, monospace" font-size="11">ESTADO PERSISTENTE</text>
+                <text x="451" y="281" fill="#f1f5f9" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">history.json (Git)</text>
+                <text x="451" y="303" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Commit automático [skip ci]</text>
+                <text x="451" y="321" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Evita repetir clips virales</text>
+
+                <!-- Node 7 (Bottom Left) -->
+                <rect x="135" y="230" width="215" height="110" rx="10" fill="#11161f" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+                <text x="151" y="257" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="11">OBSERVABILIDAD</text>
+                <text x="151" y="281" fill="#f1f5f9" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">Artefactos de fallo</text>
+                <text x="151" y="303" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Logs + last_script.json</text>
+                <text x="151" y="321" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Retención temporal CI</text>
+              </svg>
+            </div>
+            <p class="arch-caption">
+              Flujo efímero de <strong>Auto Shorts Bot</strong>: cada 4 horas un runner limpio de GitHub Actions extrae, guioniza con Gemini 3 Flash, edita en 1080×1920 con FFmpeg, publica por YouTube Data API v3 y persiste el historial en Git.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="versiones" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">03 / TRAZABILIDAD Y RELEASES</span>
+            <h2>Evolución por versiones</h2>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filtrar versiones por proyecto">
+            <button class="filter-btn is-active" type="button" data-filter="all">Todas (9)</button>
+            <button class="filter-btn" type="button" data-filter="acw">AgenteCaptacionWeb (5)</button>
+            <button class="filter-btn" type="button" data-filter="asb">Auto Shorts Bot (4)</button>
+          </div>
+        </div>
+
+        <div id="timeline-list" class="timeline-list" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-title">Juan Martín Bouchard — Ingeniería de Agentes Autónomos</p>
+        <p class="footer-note">
+          Repositorios fuente privados por seguridad operativa y propiedad intelectual. Todas las arquitecturas y versiones se mantienen documentadas y verificadas.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/juanmartinbouchard-cloud" target="_blank" rel="noopener noreferrer">Perfil GitHub</a>
+        <a href="https://github.com/juanmartinbouchard-cloud/juanmartinbouchard-cloud.github.io" target="_blank" rel="noopener noreferrer">Repo del Portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
