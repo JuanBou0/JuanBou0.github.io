@@ -5,6 +5,7 @@
 - **Coste de operación:** `0 €/mes`
 - **Cobertura geográfica:** Comunidad de Madrid y expansión nacional en España (multisectorial para pymes)
 - **Verificación automatizada:** `74` tests unitarios (16 suites) y tipado estricto TypeScript
+- **Descarga pública (bundle compilado sin código fuente):** [Releases en `agente-captacion-web-releases`](https://github.com/JuanBou0/agente-captacion-web-releases/releases/latest)
 
 ---
 

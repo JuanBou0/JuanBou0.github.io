@@ -1,6 +1,6 @@
 const RELEASES = [
   {
-    project: "acw",
+    filterKey: "escala",
     projectLabel: "AgenteCaptacionWeb",
     version: "v1.4.0",
     date: "2026-12",
@@ -16,7 +16,7 @@ const RELEASES = [
     ]
   },
   {
-    project: "acw",
+    filterKey: "ia",
     projectLabel: "AgenteCaptacionWeb",
     version: "v1.3.0",
     date: "2026-12",
@@ -32,11 +32,11 @@ const RELEASES = [
     ]
   },
   {
-    project: "acw",
+    filterKey: "escala",
     projectLabel: "AgenteCaptacionWeb",
     version: "v1.2.0",
     date: "2026-12",
-    category: "Escala",
+    category: "Escala & CI/CD",
     title: "Expansión Nacional (España) y CRM de Seguimiento",
     summary:
       "Soporte territorial dinámico en toda España, enfoque multisectorial para pymes y trazabilidad completa de contactos en D1.",
@@ -48,7 +48,7 @@ const RELEASES = [
     ]
   },
   {
-    project: "acw",
+    filterKey: "seguridad",
     projectLabel: "AgenteCaptacionWeb",
     version: "v1.1.0",
     date: "2026-12",
@@ -64,7 +64,7 @@ const RELEASES = [
     ]
   },
   {
-    project: "acw",
+    filterKey: "pipeline",
     projectLabel: "AgenteCaptacionWeb",
     version: "v1.0.0",
     date: "2026-12",
@@ -77,104 +77,12 @@ const RELEASES = [
       "Base de datos Cloudflare D1 para establecimientos, evidencias, propuestas y deduplicación.",
       "Panel privado de administración con generación de borradores comerciales asistidos por IA."
     ]
-  },
-  {
-    project: "asb",
-    projectLabel: "Auto Shorts Bot",
-    version: "v3.0.0",
-    date: "2026-11",
-    category: "IA & Routing",
-    title: "Gemini 3 Flash (thinking_level=LOW) y Soundtrack Viral",
-    summary:
-      "Actualización del analizador en nube a Gemini 3 Flash, priorización de clips virales de alta retención y librería musical renovada.",
-    highlights: [
-      "Migración del módulo de guionización a gemini-3-flash-preview con thinking_level=LOW para menor latencia.",
-      "Priorización de clips de streamers de alto alcance y retención.",
-      "Nueva librería musical slowed integrada directamente en el mezclador de editor.py y analyzer.py."
-    ]
-  },
-  {
-    project: "asb",
-    projectLabel: "Auto Shorts Bot",
-    version: "v2.0.0",
-    date: "2026-11",
-    category: "Pipeline",
-    title: "Pivote al Formato US Streamer Plug (UNIKPLUG)",
-    summary:
-      "Rediseño integral del scraper, analizador, editor y publicador hacia clips virales de streamers estadounidenses.",
-    highlights: [
-      "Reajuste de ventana de duración (15–55 s) y criterios de selección viral.",
-      "Adaptación de rótulos dinámicos, estética visual y pistas ambientales al estilo UNIKPLUG.",
-      "Sincronización automática de history.json en Git tras cada ejecución para garantizar cero repeticiones."
-    ]
-  },
-  {
-    project: "asb",
-    projectLabel: "Auto Shorts Bot",
-    version: "v1.1.0",
-    date: "2026-11",
-    category: "Escala",
-    title: "YouTube Data API v3 y Runtime Deno para yt-dlp",
-    summary:
-      "Sustitución de la publicación por navegador en la nube por subida resumible oficial vía YouTube Data API v3.",
-    highlights: [
-      "Nuevo módulo api_uploader.py con autenticación OAuth mediante token seguro en secrets.",
-      "Integración de Deno v2 en el runner de GitHub Actions para extracción estable con yt-dlp.",
-      "Mejoras de estabilidad headless y User-Agent para ejecuciones locales."
-    ]
-  },
-  {
-    project: "asb",
-    projectLabel: "Auto Shorts Bot",
-    version: "v1.0.0",
-    date: "2026-11",
-    category: "Pipeline",
-    title: "Bot Zero-Touch Inicial (1080×1920 en la Nube)",
-    summary:
-      "Primera versión autónoma ejecutada cada 4 horas en GitHub Actions con Pillow, FFmpeg y Gemini.",
-    highlights: [
-      "Autodescarga inicial de música y efectos SFX libres de derechos (setup_assets.py).",
-      "Composición vertical 1080×1920 con fondo desenfocado, spotlight circular, freeze-frame y subtítulos PNG.",
-      "Orquestación automatizada cada 4 horas en ubuntu-latest a 0 €/mes."
-    ]
   }
 ];
 
-function setupArchitectureTabs() {
-  const tabs = Array.from(document.querySelectorAll("[data-arch-tab]"));
-  const panels = {
-    acw: document.getElementById("panel-acw"),
-    asb: document.getElementById("panel-asb")
-  };
-
-  function activateTab(key, focusTab = false) {
-    tabs.forEach((tab) => {
-      const isTarget = tab.dataset.archTab === key;
-      tab.classList.toggle("is-active", isTarget);
-      tab.setAttribute("aria-selected", String(isTarget));
-      if (isTarget && focusTab) {
-        tab.focus();
-      }
-    });
-
-    Object.entries(panels).forEach(([panelKey, panel]) => {
-      if (!panel) return;
-      const active = panelKey === key;
-      panel.classList.toggle("is-active", active);
-      panel.hidden = !active;
-    });
-  }
-
-  tabs.forEach((tab) => {
-    tab.addEventListener("click", () => {
-      activateTab(tab.dataset.archTab);
-    });
-  });
-
+function setupJumpToArchitecture() {
   document.querySelectorAll("[data-jump-arch]").forEach((btn) => {
     btn.addEventListener("click", () => {
-      const target = btn.dataset.jumpArch;
-      activateTab(target);
       const section = document.getElementById("arquitectura");
       if (section) {
         section.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -190,7 +98,7 @@ function renderTimeline(filter = "all") {
   const items =
     filter === "all"
       ? RELEASES
-      : RELEASES.filter((item) => item.project === filter);
+      : RELEASES.filter((item) => item.filterKey === filter);
 
   container.textContent = "";
 
@@ -283,6 +191,6 @@ function setupReleaseFilters() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  setupArchitectureTabs();
+  setupJumpToArchitecture();
   setupReleaseFilters();
 });
